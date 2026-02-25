@@ -1,0 +1,5 @@
+# Requirements for audioomnitext project
+requests>=2.25.0
+pathlib
+typing
+argparse
